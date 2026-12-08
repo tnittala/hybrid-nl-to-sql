@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+output/
+*.sqlite
+*.sqlite3
+*.db
+*.zip
+*.log
+.DS_Store
+.idea/
+.vscode/
+# Course evaluation data is supplied separately.
+california_schools/
+formula_1/
